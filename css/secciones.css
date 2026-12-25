@@ -1,0 +1,32 @@
+#inicio { background: var(--verde); color: var(--blanco); padding-block: 96px; }
+#inicio h1 { color: var(--blanco); font-size: clamp(2.2rem, 6vw, 4rem); margin: 0; }
+.intro { max-width: 60ch; font-size: 1.15rem; }
+.boton { display: inline-block; padding: 12px 20px; border-radius: 6px; background: var(--dorado); color: var(--verde); font-weight: 700; text-decoration: none; }
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.tarjeta { padding: 4px 20px; background: var(--blanco); border: 1px solid #d5e0db; border-top: 4px solid var(--dorado); border-radius: 8px; }
+#sol-form { display: grid; gap: 8px; max-width: 420px; }
+#sol-form input:not([type="checkbox"]), #sol-form select { padding: 10px; font: inherit; border: 1px solid #9bb0a7; border-radius: 6px; }
+.casilla { display: flex; gap: 8px; align-items: center; }
+footer { padding: 24px 6%; background: var(--verde); color: var(--blanco); }
+
+/* Portada */
+#inicio { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 48px; align-items: center;
+  background: linear-gradient(160deg, #0f3d2e 55%, #16543f); }
+#inicio h1 { line-height: 1.05; margin-bottom: 20px; }
+.boton, button { transition: transform .15s; }
+.boton:hover, button:hover { transform: translateY(-2px); }
+.ejemplo { justify-self: center; width: 100%; max-width: 360px; padding: 32px; background: var(--blanco); color: var(--texto);
+  border-radius: 16px; box-shadow: 14px 14px 0 var(--dorado); }
+.ejemplo strong { display: block; font: 800 2.7rem "Bricolage Grotesque", sans-serif; color: var(--verde); }
+
+/* Tarjetas */
+.tarjeta { padding: 12px 24px; }
+.tarjeta h3 { color: var(--verde); }
+#servicios .tarjeta { background: var(--verde); color: var(--blanco); border-color: var(--verde); }
+#servicios .tarjeta h3 { color: var(--dorado); font-size: 1.4rem; }
+
+/* Calculadora y solicitud */
+#calc-form, #sol-form { max-width: 520px; padding: 28px; background: var(--blanco); color: var(--texto); border-radius: 14px;
+  border-top: 6px solid var(--dorado); box-shadow: 0 12px 32px rgba(15, 61, 46, .14); }
+#calc-resultado { max-width: 520px; }
+label { font-weight: 600; }

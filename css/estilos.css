@@ -1,0 +1,28 @@
+/* Base común: colores, fuentes y botones. Avisen antes de cambiarlo. */
+:root {
+  --verde: #0f3d2e;
+  --dorado: #c9a227;
+  --blanco: #ffffff;
+  --suave: #f3f6f4;
+  --texto: #1c2b25;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Figtree", "Segoe UI", system-ui, sans-serif; color: var(--texto); background: var(--blanco); line-height: 1.6; }
+header { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 14px 6%; background: var(--verde); border-bottom: 3px solid var(--dorado); }
+header a { color: var(--blanco); text-decoration: none; }
+.marca { font-weight: 700; color: var(--dorado); }
+nav { display: flex; flex-wrap: wrap; gap: 16px; }
+section { padding: 56px 6%; scroll-margin-top: 90px; }
+section:nth-of-type(even) { background: var(--suave); }
+h1, h2 { color: var(--verde); line-height: 1.2; }
+button { padding: 12px 20px; border: 0; border-radius: 6px; background: var(--dorado); color: var(--verde); font: inherit; font-weight: 700; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--dorado); outline-offset: 2px; }
+
+h1, h2, h3, .marca { font-family: "Bricolage Grotesque", "Segoe UI", sans-serif; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin-top: 0; }
+header { align-items: center; z-index: 10; }
+.marca { font-size: 1.3rem; }
+nav a { padding: 4px 0; border-bottom: 2px solid transparent; }
+nav a:hover { border-color: var(--dorado); }
+section { padding-block: 80px; }

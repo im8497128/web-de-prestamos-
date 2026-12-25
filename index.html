@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dale Pa’lante Préstamos</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/calculadora.css">
+  <link rel="stylesheet" href="css/secciones.css">
+</head>
+<body>
+  <header>
+    <a class="marca" href="#inicio">Dale Pa’lante Préstamos</a> GRUPO 5 
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#calculadora">Calculadora</a>
+      <a href="#solicitud">Solicitud</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <div>
+      <h1>Tu próximo paso empieza aquí</h1>
+      <p class="intro">Préstamos para personas y emprendedores en toda República Dominicana, con cuotas fijas que puedes calcular antes de solicitar.</p>
+      <a class="boton" href="#calculadora">Calcular mi cuota</a>
+      </div>
+      <aside class="ejemplo">
+        <p>Préstamo personal de RD$50,000 a 12 meses</p>
+        <strong>RD$4,727.98</strong>
+        <p>al mes, con tasa de 24 % anual</p>
+      </aside>
+    </section>
+    <section id="nosotros">
+      <h2>Nosotros</h2>
+      <p class="intro">Somos una financiera dominicana (ficticia) que apoya a personas y pequeños negocios con préstamos claros y accesibles.</p>
+      <div class="rejilla">
+        <article class="tarjeta"><h3>Misión</h3><p>Ofrecer financiamiento sencillo y transparente para que cada cliente pueda avanzar en sus metas.</p></article>
+        <article class="tarjeta"><h3>Visión</h3><p>Ser una financiera cercana y confiable en todo el territorio nacional.</p></article>
+        <article class="tarjeta"><h3>Valores</h3><p>Transparencia, respeto, responsabilidad y cercanía.</p></article>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <div class="rejilla">
+        <article class="tarjeta"><h3>Personal, 24 % anual</h3><p>Para gastos personales, compras y necesidades del hogar.</p></article>
+        <article class="tarjeta"><h3>Emprendedores, 18 % anual</h3><p>Para iniciar o hacer crecer un pequeño negocio.</p></article>
+        <article class="tarjeta"><h3>Educativo, 12 % anual</h3><p>Para estudios, cursos y materiales educativos.</p></article>
+        <article class="tarjeta"><h3>Emergencia, 30 % anual</h3><p>Para situaciones inesperadas y gastos urgentes.</p></article>
+      </div>
+      <p><strong>Requisitos:</strong> ser mayor de 18 años, tener cédula, presentar comprobante de ingresos y tener un medio de contacto.</p>
+    </section>
+
+    <section id="calculadora">
+      <h2>Calcula tu cuota</h2>
+      <form id="calc-form" novalidate>
+        <label for="calc-tipo">Tipo de préstamo</label>
+        <select id="calc-tipo">
+          <option value="24">Personal (24 % anual)</option>
+          <option value="18">Emprendedores (18 % anual)</option>
+          <option value="12">Educativo (12 % anual)</option>
+          <option value="30">Emergencia (30 % anual)</option>
+        </select>
+
+        <label for="calc-monto">Monto (RD$5,000 a RD$500,000)</label>
+        <input id="calc-monto" type="number" min="5000" max="500000" value="50000">
+
+        <label for="calc-plazo">Plazo en meses (6 a 36)</label>
+        <input id="calc-plazo" type="number" min="6" max="36" value="12">
+
+        <button type="submit">Calcular cuota</button>
+      </form>
+      <div id="calc-resultado" aria-live="polite"></div>
+      <p>Simulación de un proyecto académico. La empresa es ficticia.</p>
+    </section>
+
+    <section id="solicitud">
+      <h2>Solicitud</h2>
+      <p>Formulario de demostración: no envía ni guarda datos. Usa datos inventados.</p>
+      <form id="sol-form">
+        <label for="sol-nombre">Nombre completo</label>
+        <input id="sol-nombre" required minlength="3">
+        <label for="sol-cedula">Cédula (000-0000000-0)</label>
+        <input id="sol-cedula" required pattern="\d{3}-?\d{7}-?\d" title="11 dígitos">
+        <label for="sol-edad">Edad</label>
+        <input id="sol-edad" type="number" required min="18" max="100">
+        <label for="sol-tel">Teléfono</label>
+        <input id="sol-tel" type="tel" required pattern="8[024]9-?\d{3}-?\d{4}" title="Número 809, 829 o 849">
+        <label for="sol-tipo">Tipo de préstamo</label>
+        <select id="sol-tipo"><option>Personal</option><option>Emprendedores</option><option>Educativo</option><option>Emergencia</option></select>
+        <label class="casilla"><input type="checkbox" required> Puedo presentar comprobante de ingresos</label>
+        <button type="submit">Enviar solicitud</button>
+      </form>
+      <p id="sol-mensaje" role="status"></p>
+    </section>
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="rejilla">
+        <article class="tarjeta"><h3>Teléfono</h3><p>809-230-1020</p></article>
+        <article class="tarjeta"><h3>WhatsApp</h3><p>829-230-1040</p></article>
+        <article class="tarjeta"><h3>Correo</h3><p>info@dalepalante.example</p></article>
+      </div>
+      <p>Atendemos en todo el país y damos seguimiento por teléfono o WhatsApp.</p>
+    </section>
+  </main>
+  <footer>Dale Pa’lante Préstamos. Proyecto académico, empresa ficticia.</footer>
+
+  <script src="js/calculadora.js"></script>
+  <script src="js/solicitud.js"></script>
+</body>
+</html>

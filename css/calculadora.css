@@ -1,0 +1,7 @@
+#calc-form { display: grid; gap: 8px; max-width: 420px; }
+#calc-form input, #calc-form select { padding: 10px; font: inherit; border: 1px solid #9bb0a7; border-radius: 6px; }
+#calc-form button { margin-top: 8px; }
+#calc-resultado { max-width: 420px; margin-top: 20px; }
+.calc-caja { padding: 18px; background: var(--verde); color: var(--blanco); border-radius: 8px; }
+.calc-cuota { display: block; font-size: 2rem; color: var(--dorado); }
+.calc-error { color: #a3261b; font-weight: 600; }
